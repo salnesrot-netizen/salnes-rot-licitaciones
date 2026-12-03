@@ -1,7 +1,7 @@
 {
-  "actualizado": "02/12/2026 04:14",
+  "actualizado": "03/12/2026 08:52",
   "fuente": "https://contratacion.aena.es/contratacion/principal?portal=licitaciones",
-  "total": 113,
+  "total": 119,
   "recomendadas": 7,
   "prioridad_alta": 0,
   "prioridad_media": 7,
@@ -371,20 +371,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "DTC-546/2026",
-      "titulo": "ACTUALIZACIÓN Y SOPORTE DE LI [...]",
-      "lugar": "23.11.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181150&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "DPM-94/2026",
       "titulo": "ACUERDO MARCO PARA LA ELABORA [...]",
       "lugar": "23.11.2026 ( web )",
@@ -455,6 +441,20 @@
       "coincidencias": []
     },
     {
+      "identificacion": "ACE-93/2026",
+      "titulo": "AMPLIACIÓN Y MEJORA DEL SISTE [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=8632134288&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
       "identificacion": "BCN-170/2026",
       "titulo": "AMPLIACIÓN Y RENOVACIÓN DE AS [...]",
       "lugar": "20.11.2026 ( web )",
@@ -462,6 +462,20 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9620149219&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
+      "identificacion": "ACE-96/2026",
+      "titulo": "APTO.CESAR MANR LANZAROTE",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=8632134302&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -511,6 +525,20 @@
       "coincidencias": []
     },
     {
+      "identificacion": "IBZ-131/2026",
+      "titulo": "CONSTRUCCIÓN DE FASE C DEL SS [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9632134100&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
       "identificacion": "DDT-251/2026",
       "titulo": "DESARROLLO Y MANTENIMIENTO DE [...]",
       "lugar": "04.08.2026 ( web )",
@@ -533,20 +561,6 @@
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9621626679&tipoexp=400",
       "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "FUE-104/2026",
-      "titulo": "DOTACIÓN DE ALUMBRADO GENERAL [...]",
-      "lugar": "26.11.2026",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=FUE 104/2026&consultaEstado=400&idExp=5",
-      "fuente": "AENA Menor",
       "recomendada": false,
       "prioridad": "BAJA",
       "puntuacion": 0,
@@ -637,6 +651,34 @@
       "coincidencias": []
     },
     {
+      "identificacion": "ACE-98/2026",
+      "titulo": "MANTENIMIENTO DEL SISTEMA DE [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=8632134371&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
+      "identificacion": "ACE-95/2026",
+      "titulo": "MATERIAL DE GIMNASIO PARA EL [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=8632134300&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
       "identificacion": "XRY-86/2026",
       "titulo": "MEJORA DE LA EFICIENCIA DEL C [...]",
       "lugar": "24.11.2026 ( web )",
@@ -658,20 +700,6 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9631161463&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "DTC-457/2026",
-      "titulo": "MODERNIZACIÓN Y EXPANSIÓN DEL [...]",
-      "lugar": "27.10.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610180182&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -1099,6 +1127,20 @@
       "coincidencias": []
     },
     {
+      "identificacion": "BCN-217/2026",
+      "titulo": "SERVICIO DE IPO PARA ASCENSOR [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9620149461&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
       "identificacion": "BCN-232/2026",
       "titulo": "SERVICIO DE LABORATORIO MEDIO [...]",
       "lugar": "01.12.2026 ( web )",
@@ -1309,6 +1351,20 @@
       "coincidencias": []
     },
     {
+      "identificacion": "BCN-226/2026",
+      "titulo": "SERVICIO PARA LA ELABORACIÓN, [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9620149517&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
       "identificacion": "AGP-174/2026",
       "titulo": "SERVICIO TRANSITORIO DE INFOR [...]",
       "lugar": "27.11.2026 ( web )",
@@ -1449,6 +1505,20 @@
       "coincidencias": []
     },
     {
+      "identificacion": "MAD-200/2026",
+      "titulo": "SUMINISTRO DE MEDICAMENTOS PA [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9700112368&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
       "identificacion": "SVQ-55/2026",
       "titulo": "SUMINISTRO DE POSTES DE SEPAR [...]",
       "lugar": "27.11.2026 ( web )",
@@ -1483,7 +1553,7 @@
       "cantidad": "",
       "estimado": "",
       "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=PMI 124/2026&consultaEstado=400&idExp=6",
+      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=PMI 124/2026&consultaEstado=400&idExp=5",
       "fuente": "AENA Menor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -1498,6 +1568,20 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=4000296345&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
+      "identificacion": "ACE-90/2026",
+      "titulo": "SUMINISTRO E INSTALACION DE S [...]",
+      "lugar": "03.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=8632134245&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
