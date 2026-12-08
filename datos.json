@@ -1,7 +1,7 @@
 {
-  "actualizado": "07/12/2026 20:40",
+  "actualizado": "08/12/2026 19:25",
   "fuente": "https://contratacion.aena.es/contratacion/principal?portal=licitaciones",
-  "total": 112,
+  "total": 108,
   "recomendadas": 9,
   "prioridad_alta": 0,
   "prioridad_media": 9,
@@ -585,20 +585,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "RGS-38/2026",
-      "titulo": "INSTALACIÓN DE CARRIL DE ANCL [...]",
-      "lugar": "25.11.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=2100410012&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "SVQ-63/2026",
       "titulo": "Mantenimiento de Aplicativo G [...]",
       "lugar": "27.11.2026 ( web )",
@@ -711,20 +697,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "MAH-107/2026",
-      "titulo": "NUEVAS OFICINAS EN PLANTA P00 [...]",
-      "lugar": "18.11.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9632134004&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "PMI-128/2026",
       "titulo": "NUEVOS LOCALES EN TERRAZA SOL [...]",
       "lugar": "24.11.2026 ( web )",
@@ -830,20 +802,6 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=4000296556&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "RJL-35/2026",
-      "titulo": "RECONFIGURACIÓN DEL FILTRO DE [...]",
-      "lugar": "25.11.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=2100409152&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -1307,20 +1265,6 @@
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=BIO 115/2026&consultaEstado=400&idExp=1",
       "fuente": "AENA Menor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "ALC-115/2026",
-      "titulo": "SUMINISTRO DE BOLSAS PARA EL [...]",
-      "lugar": "23.11.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9630109851&tipoexp=400",
-      "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
       "puntuacion": 0,
