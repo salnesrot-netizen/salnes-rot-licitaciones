@@ -1,10 +1,10 @@
 {
-  "actualizado": "23/12/2026 14:44",
+  "actualizado": "24/12/2026 14:44",
   "fuente": "https://contratacion.aena.es/contratacion/principal?portal=licitaciones",
-  "total": 96,
-  "recomendadas": 8,
+  "total": 85,
+  "recomendadas": 6,
   "prioridad_alta": 0,
-  "prioridad_media": 8,
+  "prioridad_media": 6,
   "elementos": [
     {
       "identificacion": "LCG-80/2026",
@@ -52,38 +52,6 @@
       "puntuacion": 30,
       "coincidencias": [
         "adecuacion"
-      ]
-    },
-    {
-      "identificacion": "DIN-636/2026",
-      "titulo": "ADECUACIÓN DEL ÁREA TERMINAL. [...]",
-      "lugar": "23.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181972&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": true,
-      "prioridad": "MEDIA",
-      "puntuacion": 30,
-      "coincidencias": [
-        "adecuacion"
-      ]
-    },
-    {
-      "identificacion": "DIN-628/2026",
-      "titulo": "AMPLIACIÓN Y REMODELACIÓN PRO [...]",
-      "lugar": "23.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181808&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": true,
-      "prioridad": "MEDIA",
-      "puntuacion": 25,
-      "coincidencias": [
-        "remodelacion"
       ]
     },
     {
@@ -149,20 +117,6 @@
       "coincidencias": [
         "equipamiento"
       ]
-    },
-    {
-      "identificacion": "DIN-630/2026",
-      "titulo": "23.12.2026 ( web )",
-      "lugar": "NUEVA SEDE DE AENA",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610182028&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
     },
     {
       "identificacion": "DIN-237/2022",
@@ -277,20 +231,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "DIN-664/2026",
-      "titulo": "AMPLIACIÓN PLATAFORMA T4S NOR [...]",
-      "lugar": "23.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610182147&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "BCN-234/2026",
       "titulo": "APTO.J.TARRAD BARCELONA P",
       "lugar": "22.12.2026 ( web )",
@@ -382,34 +322,6 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181767&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "DTC-514/2026",
-      "titulo": "GOBIERNO Y OPERACIÓN DE CIBER [...]",
-      "lugar": "23.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181488&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "DIN-208/2026",
-      "titulo": "ILUMINACIÓN SATE T4 Y T4S DEL [...]",
-      "lugar": "14.10.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610178102&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -515,20 +427,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "PMI-100/2026",
-      "titulo": "NUEVA ILUMINACION EN URBANIZA [...]",
-      "lugar": "01.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9626211846&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "DIN-408/2026",
       "titulo": "NUEVA INSTALACIÓN DE AEROTERM [...]",
       "lugar": "04.12.2026 ( web )",
@@ -557,20 +455,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "DIN-594/2026",
-      "titulo": "NUEVO APARCAMIENTO P2N PROCES [...]",
-      "lugar": "23.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181630&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "DIN-545/2026",
       "titulo": "NUEVO EDIFICIO PARA OPERADORE [...]",
       "lugar": "14.12.2026 ( web )",
@@ -585,20 +469,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "DIN-599/2026",
-      "titulo": "NUEVOS VIALES PROCESADOR T123 [...]",
-      "lugar": "23.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181749&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "BCN-190/2026",
       "titulo": "PARCELACIÓN DE LA CAMPA P110 [...]",
       "lugar": "22.12.2026 ( web )",
@@ -606,20 +476,6 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9620149395&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "DIN-212/2026",
-      "titulo": "REGENERACIÓN DE PAVIMENTOS Y [...]",
-      "lugar": "20.10.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610177920&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -935,20 +791,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "QSA-32/2026",
-      "titulo": "SERVICIO DE MANTENIMIENTO DE [...]",
-      "lugar": "10.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181889&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "AGP-92/2026",
       "titulo": "SERVICIO DE MANTENIMIENTO DE [...]",
       "lugar": "09.12.2026 ( web )",
@@ -1013,20 +855,6 @@
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=SCQ 90/2026&consultaEstado=400&idExp=2",
       "fuente": "AENA Menor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "DIN-286/2026",
-      "titulo": "SERVICIO DE REDACCIÓN DE PROY [...]",
-      "lugar": "11.11.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610178322&tipoexp=400",
-      "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
       "puntuacion": 0,
@@ -1110,6 +938,20 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9626211965&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
+      "identificacion": "DIN-441/2026",
+      "titulo": "SUMINISTRO CON INSTALACIÓN PA [...]",
+      "lugar": "23.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610179880&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
