@@ -1,27 +1,11 @@
 {
-  "actualizado": "29/12/2026 15:42",
+  "actualizado": "30/12/2026 14:57",
   "fuente": "https://contratacion.aena.es/contratacion/principal?portal=licitaciones",
-  "total": 91,
-  "recomendadas": 7,
+  "total": 89,
+  "recomendadas": 6,
   "prioridad_alta": 0,
-  "prioridad_media": 7,
+  "prioridad_media": 6,
   "elementos": [
-    {
-      "identificacion": "LCG-80/2026",
-      "titulo": "ADECUACION DE CENTROS DE TRAN [...]",
-      "lugar": "22.12.2026",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=LCG 80/2026&consultaEstado=400&idExp=3",
-      "fuente": "AENA Menor",
-      "recomendada": true,
-      "prioridad": "MEDIA",
-      "puntuacion": 30,
-      "coincidencias": [
-        "adecuacion"
-      ]
-    },
     {
       "identificacion": "DIN-481/2026",
       "titulo": "ADECUACION DE PAVIMENTOS EN P [...]",
@@ -30,22 +14,6 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610180679&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": true,
-      "prioridad": "MEDIA",
-      "puntuacion": 30,
-      "coincidencias": [
-        "adecuacion"
-      ]
-    },
-    {
-      "identificacion": "PMI-126/2026",
-      "titulo": "ADECUACIÓN ACOMETIDAS ELÉCTRI [...]",
-      "lugar": "10.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9626212088&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": true,
       "prioridad": "MEDIA",
@@ -68,6 +36,22 @@
       "puntuacion": 30,
       "coincidencias": [
         "adecuacion"
+      ]
+    },
+    {
+      "identificacion": "ALC-125/2026",
+      "titulo": "REACONDICIONAMIENTO DE ZONAS [...]",
+      "lugar": "30.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9630109931&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": true,
+      "prioridad": "MEDIA",
+      "puntuacion": 30,
+      "coincidencias": [
+        "acondicionamiento"
       ]
     },
     {
@@ -351,7 +335,7 @@
       "cantidad": "",
       "estimado": "",
       "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=IBZ 156/2026&consultaEstado=400&idExp=5",
+      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=IBZ 156/2026&consultaEstado=400&idExp=4",
       "fuente": "AENA Menor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -478,20 +462,6 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=7639140299&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "PMI-118/2026",
-      "titulo": "NUEVA ACOMETIDA ELECTRICA A C [...]",
-      "lugar": "10.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9626212005&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -659,7 +629,7 @@
       "cantidad": "",
       "estimado": "",
       "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=IBZ 157/2026&consultaEstado=400&idExp=6",
+      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=IBZ 157/2026&consultaEstado=400&idExp=5",
       "fuente": "AENA Menor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -674,6 +644,20 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610180000&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
+      "identificacion": "BCN-246/2026",
+      "titulo": "RENOVACIÓN TOTAL DE PAPELERAS [...]",
+      "lugar": "30.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9620149594&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -933,20 +917,6 @@
       "coincidencias": []
     },
     {
-      "identificacion": "PMI-130/2026",
-      "titulo": "SERVICIO DE MTO DEL SW ASOCIA [...]",
-      "lugar": "10.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9626212164&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
       "identificacion": "DIN-389/2026",
       "titulo": "SERVICIO DE PROJECT MANAGEMEN [...]",
       "lugar": "25.08.2026 ( web )",
@@ -954,6 +924,20 @@
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610179303&tipoexp=400",
+      "fuente": "AENA Mayor",
+      "recomendada": false,
+      "prioridad": "BAJA",
+      "puntuacion": 0,
+      "coincidencias": []
+    },
+    {
+      "identificacion": "VLC-134/2026",
+      "titulo": "SERVICIO DE RETIRADA DE LOS R [...]",
+      "lugar": "30.12.2026 ( web )",
+      "cantidad": "",
+      "estimado": "",
+      "fecha_limite": "",
+      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9631161910&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -1019,25 +1003,11 @@
     {
       "identificacion": "DMO-575/2026",
       "titulo": "SERVICIO INTEGRAL DE GESTIÓN [...]",
-      "lugar": "29.12.2026 ( web )",
+      "lugar": "30.12.2026 ( web )",
       "cantidad": "",
       "estimado": "",
       "fecha_limite": "",
       "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9610181311&tipoexp=400",
-      "fuente": "AENA Mayor",
-      "recomendada": false,
-      "prioridad": "BAJA",
-      "puntuacion": 0,
-      "coincidencias": []
-    },
-    {
-      "identificacion": "PMI-116/2026",
-      "titulo": "SUMINISTRO CON INSTALACIÓN DE [...]",
-      "lugar": "10.12.2026 ( web )",
-      "cantidad": "",
-      "estimado": "",
-      "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/principal?portal=infoexp&idexp=9626211965&tipoexp=400",
       "fuente": "AENA Mayor",
       "recomendada": false,
       "prioridad": "BAJA",
@@ -1163,7 +1133,7 @@
       "cantidad": "",
       "estimado": "",
       "fecha_limite": "",
-      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=SDR 110/2026&consultaEstado=400&idExp=4",
+      "url": "https://contratacion.aena.es/contratacion/ecompras/pedidos/pedidos?accion=LIST&codexp=SDR 110/2026&consultaEstado=400&idExp=3",
       "fuente": "AENA Menor",
       "recomendada": false,
       "prioridad": "BAJA",
